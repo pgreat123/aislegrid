@@ -1,0 +1,123 @@
+{
+  "events": [],
+  "grid": [
+    "#####################",
+    "#P...###.....###...P#",
+    "#....AAA.....AAA....#",
+    "#....###.....###....#",
+    "#....###.....###....#",
+    "#....###.....###....#",
+    "#....AAA.....AAA....#",
+    "#C...###.....###...C#",
+    "#####################"
+  ],
+  "max_ticks": 220,
+  "name": "dev-20",
+  "orders": [
+    {
+      "arrival_tick": 15,
+      "deadline": 104,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O1",
+      "pickup": [
+        11,
+        3
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 10,
+      "deadline": 88,
+      "dropoff": [
+        19,
+        1
+      ],
+      "id": "O2",
+      "pickup": [
+        18,
+        7
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 81,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O3",
+      "pickup": [
+        10,
+        4
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 5,
+      "deadline": 142,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O4",
+      "pickup": [
+        1,
+        5
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 128,
+      "dropoff": [
+        19,
+        1
+      ],
+      "id": "O5",
+      "pickup": [
+        8,
+        6
+      ],
+      "priority": "normal"
+    }
+  ],
+  "robots": [
+    {
+      "battery": 85,
+      "id": "R1",
+      "pos": [
+        10,
+        3
+      ]
+    },
+    {
+      "battery": 96,
+      "id": "R2",
+      "pos": [
+        16,
+        6
+      ]
+    },
+    {
+      "battery": 59,
+      "id": "R3",
+      "pos": [
+        2,
+        2
+      ]
+    },
+    {
+      "battery": 100,
+      "id": "R4",
+      "pos": [
+        10,
+        4
+      ]
+    }
+  ],
+  "seed": 114
+}

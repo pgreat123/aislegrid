@@ -1,0 +1,133 @@
+{
+  "events": [],
+  "grid": [
+    "###############",
+    "#P..#######..P#",
+    "#...#######...#",
+    "#...AAAAAAA...#",
+    "#...#######...#",
+    "#C..#######..C#",
+    "###############"
+  ],
+  "max_ticks": 220,
+  "name": "dev-22",
+  "orders": [
+    {
+      "arrival_tick": 10,
+      "deadline": 81,
+      "dropoff": [
+        13,
+        1
+      ],
+      "id": "O1",
+      "pickup": [
+        3,
+        5
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 131,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O2",
+      "pickup": [
+        3,
+        5
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 124,
+      "dropoff": [
+        13,
+        1
+      ],
+      "id": "O3",
+      "pickup": [
+        12,
+        2
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 10,
+      "deadline": 88,
+      "dropoff": [
+        13,
+        1
+      ],
+      "id": "O4",
+      "pickup": [
+        11,
+        1
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 10,
+      "deadline": 87,
+      "dropoff": [
+        13,
+        1
+      ],
+      "id": "O5",
+      "pickup": [
+        1,
+        3
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 10,
+      "deadline": 136,
+      "dropoff": [
+        13,
+        1
+      ],
+      "id": "O6",
+      "pickup": [
+        12,
+        1
+      ],
+      "priority": "urgent"
+    },
+    {
+      "arrival_tick": 10,
+      "deadline": 142,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O7",
+      "pickup": [
+        2,
+        3
+      ],
+      "priority": "normal"
+    }
+  ],
+  "robots": [
+    {
+      "battery": 86,
+      "id": "R1",
+      "pos": [
+        3,
+        5
+      ]
+    },
+    {
+      "battery": 84,
+      "id": "R2",
+      "pos": [
+        11,
+        4
+      ]
+    }
+  ],
+  "seed": 116
+}

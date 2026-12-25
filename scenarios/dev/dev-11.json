@@ -1,0 +1,163 @@
+{
+  "events": [
+    {
+      "robot": "R1",
+      "tick": 4,
+      "type": "robot_offline"
+    }
+  ],
+  "grid": [
+    "###################",
+    "#P....#######....P#",
+    "#.....#######.....#",
+    "#.....#######.....#",
+    "#.....AAAAAAA.....#",
+    "#.....#######.....#",
+    "#.....#######.....#",
+    "#C....#######....C#",
+    "###################"
+  ],
+  "max_ticks": 220,
+  "name": "dev-11",
+  "orders": [
+    {
+      "arrival_tick": 0,
+      "deadline": 90,
+      "dropoff": [
+        17,
+        1
+      ],
+      "id": "O1",
+      "pickup": [
+        5,
+        5
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 120,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O2",
+      "pickup": [
+        1,
+        3
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 128,
+      "dropoff": [
+        17,
+        1
+      ],
+      "id": "O3",
+      "pickup": [
+        15,
+        6
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 15,
+      "deadline": 124,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O4",
+      "pickup": [
+        2,
+        4
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 10,
+      "deadline": 121,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O5",
+      "pickup": [
+        5,
+        4
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 10,
+      "deadline": 103,
+      "dropoff": [
+        17,
+        1
+      ],
+      "id": "O6",
+      "pickup": [
+        14,
+        2
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 15,
+      "deadline": 150,
+      "dropoff": [
+        17,
+        1
+      ],
+      "id": "O7",
+      "pickup": [
+        3,
+        6
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 115,
+      "dropoff": [
+        17,
+        1
+      ],
+      "id": "O8",
+      "pickup": [
+        15,
+        2
+      ],
+      "priority": "normal"
+    }
+  ],
+  "robots": [
+    {
+      "battery": 78,
+      "id": "R1",
+      "pos": [
+        14,
+        5
+      ]
+    },
+    {
+      "battery": 88,
+      "id": "R2",
+      "pos": [
+        13,
+        2
+      ]
+    },
+    {
+      "battery": 74,
+      "id": "R3",
+      "pos": [
+        2,
+        1
+      ]
+    }
+  ],
+  "seed": 105
+}

@@ -1,0 +1,63 @@
+{
+  "events": [],
+  "grid": [
+    "###############",
+    "#P..#######..P#",
+    "#...#######...#",
+    "#...AAAAAAA...#",
+    "#...#######...#",
+    "#C..#######..C#",
+    "###############"
+  ],
+  "max_ticks": 80,
+  "name": "flagship-gridlock",
+  "orders": [
+    {
+      "arrival_tick": 0,
+      "deadline": 60,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O1",
+      "pickup": [
+        12,
+        2
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 60,
+      "dropoff": [
+        13,
+        1
+      ],
+      "id": "O2",
+      "pickup": [
+        2,
+        2
+      ],
+      "priority": "normal"
+    }
+  ],
+  "robots": [
+    {
+      "battery": 100,
+      "id": "R1",
+      "pos": [
+        3,
+        3
+      ]
+    },
+    {
+      "battery": 100,
+      "id": "R2",
+      "pos": [
+        11,
+        3
+      ]
+    }
+  ],
+  "seed": 1
+}

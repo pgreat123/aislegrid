@@ -1,0 +1,1478 @@
+[
+  {
+    "policy": "v2",
+    "scenario": "flagship-gridlock",
+    "conversation_id": "model-flagship-gridlock-v2",
+    "metrics": {
+      "scenario": "flagship-gridlock",
+      "ticks": 49,
+      "orders": 2,
+      "delivered": 2,
+      "delivered_on_time": 2,
+      "delivered_late": 0,
+      "undelivered": 0,
+      "deadlock_episodes": 0,
+      "deadlock_ticks": 0,
+      "collision_events": 0,
+      "distance": 50,
+      "idle_ticks": 30,
+      "wait_ticks": 0,
+      "broken_tool_events": 0
+    },
+    "totals": {
+      "input_tokens": 39581,
+      "output_tokens": 3457,
+      "model_calls": 36,
+      "tool_calls": 31,
+      "tool_errors": 5,
+      "latency_s": 21.085959672927856
+    },
+    "decisions": [
+      {
+        "tick": 0,
+        "calls": [
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                12,
+                2
+              ],
+              "robot_id": "R1"
+            },
+            "result": {
+              "robot": "R1",
+              "goal": [
+                12,
+                2
+              ],
+              "path": [
+                [
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  3
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              "length": 10,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                2,
+                2
+              ],
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "goal": [
+                2,
+                2
+              ],
+              "path": [
+                [
+                  10,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "length": 10,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "tool": "reserve_aisle",
+            "args": {
+              "end_tick": 10,
+              "robot_id": "R1",
+              "segment": "A1",
+              "start_tick": 0
+            },
+            "result": {
+              "reserved": "A1",
+              "robot": "R1",
+              "window": [
+                0,
+                10
+              ]
+            }
+          },
+          {
+            "tool": "reserve_aisle",
+            "args": {
+              "end_tick": 10,
+              "robot_id": "R2",
+              "segment": "A1",
+              "start_tick": 0
+            },
+            "result": {
+              "error": "aisle_reserved",
+              "segment": "A1",
+              "held_by": "R1"
+            }
+          },
+          {
+            "tool": "hold_robot",
+            "args": {
+              "held": true,
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "held": true
+            }
+          }
+        ],
+        "usage": {
+          "queue_time": 0.074373459,
+          "prompt_tokens": 1376,
+          "prompt_time": 0.04539629,
+          "completion_tokens": 37,
+          "completion_time": 0.038007772,
+          "total_tokens": 1413,
+          "total_time": 0.083404062,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 12
+          }
+        },
+        "latency_s": 0.49
+      },
+      {
+        "tick": 5,
+        "calls": [
+          {
+            "tool": "assign_robot",
+            "args": {
+              "order_id": "O1",
+              "robot_id": "R1"
+            },
+            "result": {
+              "assigned": "O1",
+              "robot": "R1",
+              "goal": [
+                12,
+                2
+              ],
+              "path_len": 10
+            }
+          },
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                12,
+                2
+              ],
+              "robot_id": "R1"
+            },
+            "result": {
+              "robot": "R1",
+              "goal": [
+                12,
+                2
+              ],
+              "path": [
+                [
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  3
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              "length": 10,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                2,
+                2
+              ],
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "goal": [
+                2,
+                2
+              ],
+              "path": [
+                [
+                  10,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "length": 10,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "tool": "reserve_aisle",
+            "args": {
+              "end_tick": 15,
+              "robot_id": "R1",
+              "segment": "A1",
+              "start_tick": 5
+            },
+            "result": {
+              "reserved": "A1",
+              "robot": "R1",
+              "window": [
+                5,
+                15
+              ]
+            }
+          },
+          {
+            "tool": "hold_robot",
+            "args": {
+              "held": true,
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "held": true
+            }
+          }
+        ],
+        "usage": {
+          "queue_time": 0.222138088,
+          "prompt_tokens": 1370,
+          "prompt_time": 0.083821981,
+          "completion_tokens": 54,
+          "completion_time": 0.055081589,
+          "total_tokens": 1424,
+          "total_time": 0.13890357,
+          "completion_tokens_details": {
+            "reasoning_tokens": 29
+          }
+        },
+        "latency_s": 0.8
+      },
+      {
+        "tick": 10,
+        "calls": [
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                2,
+                2
+              ],
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "goal": [
+                2,
+                2
+              ],
+              "path": [
+                [
+                  10,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "length": 10,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "tool": "reserve_aisle",
+            "args": {
+              "end_tick": 20,
+              "robot_id": "R2",
+              "segment": "A1",
+              "start_tick": 10
+            },
+            "result": {
+              "error": "aisle_reserved",
+              "segment": "A1",
+              "held_by": "R1"
+            }
+          },
+          {
+            "tool": "hold_robot",
+            "args": {
+              "held": true,
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "held": true
+            }
+          }
+        ],
+        "usage": {
+          "queue_time": 0.07441064,
+          "prompt_tokens": 1251,
+          "prompt_time": 0.018288836,
+          "completion_tokens": 65,
+          "completion_time": 0.066883049,
+          "total_tokens": 1316,
+          "total_time": 0.085171885,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 45
+          }
+        },
+        "latency_s": 0.42
+      },
+      {
+        "tick": 15,
+        "calls": [
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                2,
+                2
+              ],
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "goal": [
+                2,
+                2
+              ],
+              "path": [
+                [
+                  11,
+                  3
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "length": 11,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "tool": "reserve_aisle",
+            "args": {
+              "end_tick": 26,
+              "robot_id": "R2",
+              "segment": "A1",
+              "start_tick": 15
+            },
+            "result": {
+              "reserved": "A1",
+              "robot": "R2",
+              "window": [
+                15,
+                26
+              ]
+            }
+          },
+          {
+            "tool": "assign_robot",
+            "args": {
+              "order_id": "O2",
+              "robot_id": "R2"
+            },
+            "result": {
+              "assigned": "O2",
+              "robot": "R2",
+              "goal": [
+                2,
+                2
+              ],
+              "path_len": 11
+            }
+          },
+          {
+            "tool": "hold_robot",
+            "args": {
+              "held": false,
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "held": false
+            }
+          }
+        ],
+        "usage": {
+          "queue_time": 0.002834364,
+          "prompt_tokens": 1280,
+          "prompt_time": 0.021219402,
+          "completion_tokens": 53,
+          "completion_time": 0.057038969,
+          "total_tokens": 1333,
+          "total_time": 0.078258371,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 28
+          }
+        },
+        "latency_s": 0.47
+      },
+      {
+        "tick": 20,
+        "calls": [
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                1,
+                1
+              ],
+              "robot_id": "R1"
+            },
+            "result": {
+              "robot": "R1",
+              "goal": [
+                1,
+                1
+              ],
+              "path": [
+                [
+                  11,
+                  2
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "length": 14,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "tool": "reserve_aisle",
+            "args": {
+              "end_tick": 34,
+              "robot_id": "R1",
+              "segment": "A1",
+              "start_tick": 20
+            },
+            "result": {
+              "error": "aisle_reserved",
+              "segment": "A1",
+              "held_by": "R2"
+            }
+          },
+          {
+            "tool": "hold_robot",
+            "args": {
+              "held": true,
+              "robot_id": "R1"
+            },
+            "result": {
+              "robot": "R1",
+              "held": true
+            }
+          }
+        ],
+        "usage": {
+          "queue_time": 0.003200045,
+          "prompt_tokens": 1281,
+          "prompt_time": 0.050964384,
+          "completion_tokens": 38,
+          "completion_time": 0.040297224,
+          "total_tokens": 1319,
+          "total_time": 0.091261608,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 28
+          }
+        },
+        "latency_s": 0.43
+      },
+      {
+        "tick": 25,
+        "calls": [
+          {
+            "tool": "assign_robot",
+            "args": {
+              "order_id": "O1",
+              "robot_id": "R1"
+            },
+            "result": {
+              "assigned": "O1",
+              "robot": "R1",
+              "goal": [
+                1,
+                1
+              ],
+              "path_len": 14
+            }
+          },
+          {
+            "tool": "hold_robot",
+            "args": {
+              "held": false,
+              "robot_id": "R1"
+            },
+            "result": {
+              "robot": "R1",
+              "held": false
+            }
+          },
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                1,
+                1
+              ],
+              "robot_id": "R1"
+            },
+            "result": {
+              "robot": "R1",
+              "goal": [
+                1,
+                1
+              ],
+              "path": [
+                [
+                  11,
+                  2
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "length": 14,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "tool": "reserve_aisle",
+            "args": {
+              "end_tick": 39,
+              "robot_id": "R1",
+              "segment": "A1",
+              "start_tick": 25
+            },
+            "result": {
+              "reserved": "A1",
+              "robot": "R1",
+              "window": [
+                25,
+                39
+              ]
+            }
+          },
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                13,
+                1
+              ],
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "goal": [
+                13,
+                1
+              ],
+              "path": [
+                [
+                  3,
+                  3
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  3
+                ],
+                [
+                  13,
+                  3
+                ],
+                [
+                  13,
+                  2
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              "length": 13,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          }
+        ],
+        "usage": {
+          "queue_time": 0.002991255,
+          "prompt_tokens": 1322,
+          "prompt_time": 0.066028662,
+          "completion_tokens": 57,
+          "completion_time": 0.059646023,
+          "total_tokens": 1379,
+          "total_time": 0.125674685,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 30
+          }
+        },
+        "latency_s": 0.58
+      },
+      {
+        "tick": 30,
+        "calls": [
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                13,
+                1
+              ],
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "goal": [
+                13,
+                1
+              ],
+              "path": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  3
+                ],
+                [
+                  13,
+                  3
+                ],
+                [
+                  13,
+                  2
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              "length": 14,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "tool": "hold_robot",
+            "args": {
+              "held": true,
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "held": true
+            }
+          }
+        ],
+        "usage": {
+          "queue_time": 0.052437536,
+          "prompt_tokens": 1212,
+          "prompt_time": 0.061125321,
+          "completion_tokens": 46,
+          "completion_time": 0.04804484,
+          "total_tokens": 1258,
+          "total_time": 0.109170161,
+          "completion_tokens_details": {
+            "reasoning_tokens": 36
+          }
+        },
+        "latency_s": 0.6
+      },
+      {
+        "tick": 35,
+        "calls": [
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                13,
+                1
+              ],
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "goal": [
+                13,
+                1
+              ],
+              "path": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  3
+                ],
+                [
+                  13,
+                  3
+                ],
+                [
+                  13,
+                  2
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              "length": 14,
+              "aisle_segments": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "tool": "reserve_aisle",
+            "args": {
+              "end_tick": 49,
+              "robot_id": "R2",
+              "segment": "A1",
+              "start_tick": 35
+            },
+            "result": {
+              "reserved": "A1",
+              "robot": "R2",
+              "window": [
+                35,
+                49
+              ]
+            }
+          },
+          {
+            "tool": "assign_robot",
+            "args": {
+              "order_id": "O2",
+              "robot_id": "R2"
+            },
+            "result": {
+              "assigned": "O2",
+              "robot": "R2",
+              "goal": [
+                13,
+                1
+              ],
+              "path_len": 14
+            }
+          },
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                1,
+                1
+              ],
+              "robot_id": "R1"
+            },
+            "result": {
+              "robot": "R1",
+              "goal": [
+                1,
+                1
+              ],
+              "path": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "length": 4,
+              "aisle_segments": []
+            }
+          }
+        ],
+        "usage": {
+          "queue_time": 0.003014633,
+          "prompt_tokens": 1278,
+          "prompt_time": 0.017883658,
+          "completion_tokens": 80,
+          "completion_time": 0.086414105,
+          "total_tokens": 1358,
+          "total_time": 0.104297763,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 53
+          }
+        },
+        "latency_s": 0.48
+      }
+    ],
+    "backend": "sentry"
+  },
+  {
+    "policy": "v1",
+    "scenario": "flagship-gridlock",
+    "conversation_id": "model-flagship-gridlock-v1",
+    "metrics": {
+      "scenario": "flagship-gridlock",
+      "ticks": 80,
+      "orders": 2,
+      "delivered": 1,
+      "delivered_on_time": 1,
+      "delivered_late": 0,
+      "undelivered": 1,
+      "deadlock_episodes": 0,
+      "deadlock_ticks": 0,
+      "collision_events": 0,
+      "distance": 18,
+      "idle_ticks": 61,
+      "wait_ticks": 0,
+      "broken_tool_events": 0
+    },
+    "totals": {
+      "input_tokens": 10360,
+      "output_tokens": 804,
+      "model_calls": 9,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "latency_s": 5.661206245422363
+    },
+    "decisions": [
+      {
+        "tick": 0,
+        "calls": [
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                2,
+                2
+              ],
+              "robot_id": "R1"
+            },
+            "result": {
+              "robot": "R1",
+              "goal": [
+                2,
+                2
+              ],
+              "path": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "length": 2,
+              "aisle_segments": []
+            }
+          },
+          {
+            "tool": "plan_route",
+            "args": {
+              "goal": [
+                12,
+                2
+              ],
+              "robot_id": "R2"
+            },
+            "result": {
+              "robot": "R2",
+              "goal": [
+                12,
+                2
+              ],
+              "path": [
+                [
+                  12,
+                  3
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              "length": 2,
+              "aisle_segments": []
+            }
+          },
+          {
+            "tool": "assign_robot",
+            "args": {
+              "order_id": "O2",
+              "robot_id": "R1"
+            },
+            "result": {
+              "assigned": "O2",
+              "robot": "R1",
+              "goal": [
+                2,
+                2
+              ],
+              "path_len": 2
+            }
+          },
+          {
+            "tool": "assign_robot",
+            "args": {
+              "order_id": "O1",
+              "robot_id": "R2"
+            },
+            "result": {
+              "assigned": "O1",
+              "robot": "R2",
+              "goal": [
+                12,
+                2
+              ],
+              "path_len": 2
+            }
+          }
+        ],
+        "usage": {
+          "queue_time": 0.11456123,
+          "prompt_tokens": 1305,
+          "prompt_time": 0.020096276,
+          "completion_tokens": 71,
+          "completion_time": 0.073180109,
+          "total_tokens": 1376,
+          "total_time": 0.093276385,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 61
+          }
+        },
+        "latency_s": 0.65
+      },
+      {
+        "tick": 5,
+        "calls": [
+          {
+            "tool": "assign_robot",
+            "args": {
+              "order_id": "O1",
+              "robot_id": "R2"
+            },
+            "result": {
+              "assigned": "O1",
+              "robot": "R2",
+              "goal": [
+                1,
+                1
+              ],
+              "path_len": 14
+            }
+          },
+          {
+            "tool": "assign_robot",
+            "args": {
+              "order_id": "O2",
+              "robot_id": "R1"
+            },
+            "result": {
+              "assigned": "O2",
+              "robot": "R1",
+              "goal": [
+                13,
+                1
+              ],
+              "path_len": 14
+            }
+          },
+          {
+            "tool": "hold_robot",
+            "args": {
+              "held": true,
+              "robot_id": "R1"
+            },
+            "result": {
+              "robot": "R1",
+              "held": true
+            }
+          }
+        ],
+        "usage": {
+          "queue_time": 0.030259816,
+          "prompt_tokens": 1207,
+          "prompt_time": 0.06118425,
+          "completion_tokens": 79,
+          "completion_time": 0.085274032,
+          "total_tokens": 1286,
+          "total_time": 0.146458282,
+          "completion_tokens_details": {
+            "reasoning_tokens": 69
+          }
+        },
+        "latency_s": 0.56
+      }
+    ],
+    "backend": "sentry"
+  }
+]

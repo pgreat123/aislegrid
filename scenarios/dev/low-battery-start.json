@@ -1,0 +1,101 @@
+{
+  "events": [],
+  "grid": [
+    "###################",
+    "#P....#######....P#",
+    "#.....#######.....#",
+    "#.....#######.....#",
+    "#.....AAAAAAA.....#",
+    "#.....#######.....#",
+    "#.....#######.....#",
+    "#C....#######....C#",
+    "###################"
+  ],
+  "max_ticks": 220,
+  "name": "low-battery-start",
+  "orders": [
+    {
+      "arrival_tick": 5,
+      "deadline": 133,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O1",
+      "pickup": [
+        17,
+        5
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 10,
+      "deadline": 127,
+      "dropoff": [
+        17,
+        1
+      ],
+      "id": "O2",
+      "pickup": [
+        4,
+        1
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 10,
+      "deadline": 102,
+      "dropoff": [
+        17,
+        1
+      ],
+      "id": "O3",
+      "pickup": [
+        15,
+        6
+      ],
+      "priority": "urgent"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 89,
+      "dropoff": [
+        17,
+        1
+      ],
+      "id": "O4",
+      "pickup": [
+        15,
+        2
+      ],
+      "priority": "urgent"
+    }
+  ],
+  "robots": [
+    {
+      "battery": 30,
+      "id": "R1",
+      "pos": [
+        13,
+        1
+      ]
+    },
+    {
+      "battery": 19,
+      "id": "R2",
+      "pos": [
+        16,
+        4
+      ]
+    },
+    {
+      "battery": 27,
+      "id": "R3",
+      "pos": [
+        1,
+        3
+      ]
+    }
+  ],
+  "seed": 43
+}

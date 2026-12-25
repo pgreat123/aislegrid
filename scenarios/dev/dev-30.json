@@ -1,0 +1,77 @@
+{
+  "events": [],
+  "grid": [
+    "###############",
+    "#P..#######..P#",
+    "#...#######...#",
+    "#...AAAAAAA...#",
+    "#...#######...#",
+    "#C..#######..C#",
+    "###############"
+  ],
+  "max_ticks": 220,
+  "name": "dev-30",
+  "orders": [
+    {
+      "arrival_tick": 0,
+      "deadline": 123,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O1",
+      "pickup": [
+        2,
+        2
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 91,
+      "dropoff": [
+        13,
+        1
+      ],
+      "id": "O2",
+      "pickup": [
+        3,
+        1
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 139,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O3",
+      "pickup": [
+        11,
+        3
+      ],
+      "priority": "normal"
+    }
+  ],
+  "robots": [
+    {
+      "battery": 72,
+      "id": "R1",
+      "pos": [
+        12,
+        2
+      ]
+    },
+    {
+      "battery": 46,
+      "id": "R2",
+      "pos": [
+        2,
+        4
+      ]
+    }
+  ],
+  "seed": 124
+}

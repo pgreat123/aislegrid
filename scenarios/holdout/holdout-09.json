@@ -1,0 +1,107 @@
+{
+  "events": [],
+  "grid": [
+    "###################",
+    "#P....#######....P#",
+    "#.....#######.....#",
+    "#.....#######.....#",
+    "#.....AAAAAAA.....#",
+    "#.....#######.....#",
+    "#.....#######.....#",
+    "#C....#######....C#",
+    "###################"
+  ],
+  "max_ticks": 220,
+  "name": "holdout-09",
+  "orders": [
+    {
+      "arrival_tick": 0,
+      "deadline": 115,
+      "dropoff": [
+        17,
+        1
+      ],
+      "id": "O1",
+      "pickup": [
+        14,
+        1
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 5,
+      "deadline": 145,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O2",
+      "pickup": [
+        16,
+        4
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 0,
+      "deadline": 125,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O3",
+      "pickup": [
+        17,
+        2
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 5,
+      "deadline": 99,
+      "dropoff": [
+        1,
+        1
+      ],
+      "id": "O4",
+      "pickup": [
+        3,
+        3
+      ],
+      "priority": "normal"
+    },
+    {
+      "arrival_tick": 10,
+      "deadline": 114,
+      "dropoff": [
+        17,
+        1
+      ],
+      "id": "O5",
+      "pickup": [
+        16,
+        2
+      ],
+      "priority": "normal"
+    }
+  ],
+  "robots": [
+    {
+      "battery": 71,
+      "id": "R1",
+      "pos": [
+        13,
+        1
+      ]
+    },
+    {
+      "battery": 94,
+      "id": "R2",
+      "pos": [
+        3,
+        6
+      ]
+    }
+  ],
+  "seed": 908
+}

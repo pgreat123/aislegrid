@@ -1,0 +1,16 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "holdout-01": "b4c97b90d12f6d634149d246ea4d56b1b9b7012f841034536c81344c1adfab35",
+    "holdout-02": "32aa0e261f6c3a896074b1b9c60b1a698d7679114d2aa12d69fbf3da3ca3ce36",
+    "holdout-03": "40f38cd8e542f64143f82c4f7d1cb94c7d04395f65891f4125eacd85c92b7e50",
+    "holdout-04": "e854a360795c22016e5e8b5cc1c8d9b5d3af7932292e29e3cb7177af95ccc78e",
+    "holdout-05": "272ea3aa0f29ade2055ef8c68e6a29092abfb1a94b94ea7b41bb7b5449d3777e",
+    "holdout-06": "fbf07887df81b67fc652c114a6a5fe845c4e8d7182638699e3f4aad5b00a0e3e",
+    "holdout-07": "9a1510ca529a254564e39c3f634ee46018abf1f66782a29ebd6db70fb3c2e9b0",
+    "holdout-08": "d1b43d07bedd8bb8c089e04f7abd81033ddaaa59dfd41089ca4b96562c701e9c",
+    "holdout-09": "a36979c5e9def6faae6acda956880d96b3de1e2a81b99ea6323f773c52de5ece",
+    "holdout-10": "3da1b34e35419836d9268a12164aac304d79605feadae88671a222130709e66b"
+  },
+  "combined": "7184804197b8c7954d8ea5ca8613f3edb7c4df58f1cdba07d18cfac0d3b2cd11"
+}
